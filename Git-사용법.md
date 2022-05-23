@@ -14,7 +14,7 @@
 
 협업 시 준수해야 할 규칙은 다음과 같다.
 
-1. android, develop-android branch 에서의 작업은 원칙적으로 금지한다.
+1. main, release, develop, be-develop, aos-develop branch 에서의 작업은 원칙적으로 금지한다.
 2. 자신이 담당한 부분 이외에 다른 팀원이 담당한 부분을 수정할 때는 Slack을 통해 변경 사항을 전달한다.
 3. 본인의 Pull Request는 같은 분야 사람과 논의 후에 Merge한다.
 4. Commit, Push, Merge, Pull Request 등 모든 작업은 앱이 정상적으로 실행되는지 확인 후 수행한다.
@@ -31,7 +31,7 @@ Branch의 Naming Rule은 1.2.1을 따른다. Branch는 가능한 한 작업단�
 - `feature` : 기능을 개발하는 브랜치, 이슈별/작업별로 브랜치를 생성하여 기능을 개발한다
 - `fix` : 버그를 수정하는 브랜치
 
-`feature/기능설명` `fix/기능설명`
+`feature/기능설명-이슈번호` `fix/기능설명-이슈번호`
 
 
 # 1.3. Issue  
