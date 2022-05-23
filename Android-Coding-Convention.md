@@ -53,7 +53,7 @@ CustomCalendarView.kt → view_custom_calendar.xml
 
 - `Icon` ic_
 - `Image` img_
-- `Background` bg_
+- `Background` background_
 - `selector` selector_
 - `Shape` `<shame>_<color>_<radius>_<value>`
 
@@ -88,33 +88,4 @@ CustomCalendarView.kt → view_custom_calendar.xml
 <style name="TextSubtitle1" parent="TextAppearance.MaterialComponents.Subtitle1">
         <item name="android:textColor">@color/shoppi_black_01</item>
 </style>
-```
-
-# 3. 함수명
-
-- DO/WHAT 방식을 사용한다.
-
-- CRUD에 따른 함수명
-
-```
-Create - create<WHAT>
-Read - return 값이 있는 경우 : get<WHAT>, 없는 경우 : fetch<WHAT>
-Update - update<WHAT>
-Delete - delete<WHAT>
-```
-
-# 4. 변수명
-
-- Boolean Type은 앞에 is 또는 has를 붙인다.
-  
-  약자로 줄여쓰지 않는다.
-
-- const 변수는 Upper snake case로 한다.
-
-# 5. 클래스, 인터페이스명
-
-- <CONTENT><TYPE> 방식을 사용한다.
-
-```
-예시 : UserData, UserRepository, UserDataSource
 ```
