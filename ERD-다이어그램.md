@@ -1,1 +1,0 @@
-<img width="900" alt="스크린샷 2022-05-25 오후 4 29 53" src="https://user-images.githubusercontent.com/79444040/170205968-a5d65211-1077-4ab3-9cc5-ef006a0576fa.png">
