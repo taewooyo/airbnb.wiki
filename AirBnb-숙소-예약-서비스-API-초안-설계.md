@@ -1,5 +1,8 @@
 ### Airbnb 숙소 예약 서비스 `API 설계`
 ---
+#### Postman API 명세서 링크 
+https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
+
 
 1. Http Method, URL 설계 (통합 컨트롤러 하나로 처리하는 방식)
 
