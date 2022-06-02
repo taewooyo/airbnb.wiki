@@ -6,7 +6,7 @@
 |   | Http Method   | URL                                                                  |
 |     ---    |---|     ---                                                                 |
 | 메인 레이아웃  |GET| /api/main                                                               |   
-| 검색: 위치입력 |GET| /api/search/{region}                                                    |   
+| 검색: 위치입력 |GET| /api/search                                                    |   
 | 통합         |GET| /api/search/region=?&checkIn=?&checkOut=?&minPrice=?&maxPrice=?&guest=?|  
 | 예약 확인     |GET| /api/reservations|   
 
