@@ -7,7 +7,8 @@
 |     ---    |---|     ---                                                                 |
 | 메인 레이아웃  |GET| /api/main                                                               |   
 | 검색: 위치입력 |GET| /api/search/{region}                                                    |   
-| 통합         |GET| /api/search/region=?&checkIn=?&checkOut=?&minPrice=?&maxPrice=?&guest=?|   
+| 통합         |GET| /api/search/region=?&checkIn=?&checkOut=?&minPrice=?&maxPrice=?&guest=?|  
+| 예약 확인     |GET| /api/reservations|   
 
 ---
 
@@ -39,6 +40,30 @@
        "name":"수원",
        "img":"~",
        "distance":"차로 45분 거리"
+    },
+
+    {
+       "name":"대구",
+       "img":"~",
+       "distance":"차로 3.5시간 거리"
+    }, 
+
+    {
+       "name":"울산",
+       "img":"~",
+       "distance":"차로 4.5시간 거리"
+    },
+
+    {
+       "name":"대전",
+       "img":"~",
+       "distance":"차로 2시간 거리"
+    },
+
+    {
+       "name":"부천",
+       "img":"~",
+       "distance":"차로 30분 거리"
     }
   ],
 
@@ -133,7 +158,7 @@
   ]
 }
 
-3. 검색 결과: 카드 리스트
+3. 검색 결과: 카드 리스트 (수정 필요)
 {
  // 협의 필요 (300개 가 상한선인지 ?)
  "AccommodationCount","300개 이상의 숙소",
@@ -148,5 +173,25 @@
     .... 중략 ....
   ]
 }
-```
 
+4. 예약 확인
+[
+    {
+        "checkInTime": "2022-05-23T00:00:00",
+        "checkoutTime": "2022-06-10T00:00:00",
+        "accommodationAddress": {
+            "si": "서울특별시",
+            "gun": null,
+            "gu": "서초구",
+            "dong": "양재동",
+            "eup": null
+        },
+        "accommodationName": "신라호텔",
+        "totalAmountOfDay": 1488195,
+        "totalGuest": 3,
+        "nchild": 1,
+        "ninfant": 0,
+        "nadult": 2
+    }
+]
+```
