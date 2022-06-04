@@ -9,8 +9,7 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
 |   | Http Method   | URL                                                                  |
 |     ---    |---|     ---                                                                 |
 | 메인 레이아웃  |GET| /api/main                                                               |   
-| 검색: 위치입력(검색어 입력 전) |GET| /api/search                                                    |   
-| 검색: 위치입력(검색어 입력 후) |GET| /api/search{region}                                                    |   
+| 검색: 위치입력(검색어 입력 전) |GET| /api/search                                                    |                                                     
 | 통합         |GET| /api/search/region=?&checkIn=?&checkOut=?&minPrice=?&maxPrice=?&guest=?|  
 | 예약 확인     |GET| /api/reservations|   
 
@@ -84,7 +83,7 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
   ]
 }
 
-2-1. 검색: 위치입력 (검색 전)
+2. 검색: 위치입력 (검색 전)
 {
   "근처의 인기 여행지":[
     {
@@ -134,31 +133,6 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
        "img":"~",
        "distance":"차로 30분 거리"
     }
-  ]
-}
-
-2-2. 검색: 위치입력 (검색 후 / 예) 양재)
-{
-  "검색 지역 목록":[
-    {
-      "name":"양재동, 서초구, 서울특별시"
-    },
-
-    {
-      "name":"양재역 사거리, 양재1동"
-    },
-
-    {
-      "name":"서울특별시 양재2동 시민의 숲 앞"
-    },
-
-    {
-      "name":"서울특별시 양재2동 양재 IC"
-    },
-
-    {
-      "name":"강릉시, 강원도"
-    },
   ]
 }
 
