@@ -148,7 +148,7 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
   ]
 }
 
-3. 검색 결과: 카드 리스트 (수정 필요)
+3. 검색 결과: 카드 리스트
 [
   {
     "mainImageUrl": "두 번째 숙소 메인 이미지",
