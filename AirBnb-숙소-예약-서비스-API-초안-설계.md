@@ -10,7 +10,7 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
 |     ---    |---|     ---                                                                 |
 | 메인 레이아웃  |GET| /api/main                                                               |   
 | 검색: 위치입력(검색어 입력 전) |GET| /api/search                                                    |                                                     
-| 필터링 검색         |GET| /api/filterSearch?checkinTime=?&checkoutTime=?&minPrice=?&maxPrice=?&maxGuest=?|  
+| 필터링 검색         |GET| /api/filterSearch?region=?&checkinTime=?&checkoutTime=?&minPrice=?&maxPrice=?&maxGuest=?|  
 | 예약 확인     |GET| /api/reservations|   
 
 ---
@@ -211,8 +211,8 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
 4. 예약 확인
 [
     {
-        "checkInTime": "2022-05-23T00:00:00",
-        "checkoutTime": "2022-06-10T00:00:00",
+        "checkInTime": "2022-05-23",
+        "checkoutTime": "2022-06-10",
         "accommodationAddress": {
             "si": "서울특별시",
             "gun": null,
