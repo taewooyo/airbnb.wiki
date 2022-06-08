@@ -22,7 +22,7 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
 
 예) 최소, 최대 가격에서 건너뛰기 시 기본 값
 - `minPrice` = 0
-- `minPrice` = int 타입 최대 값
+- `maxPrice` = int 타입 최대 값
 
 예) 최대 게스트 수 건너뛰기 시 기본 값
 - `maxGuest` = int 타입 최대 값
