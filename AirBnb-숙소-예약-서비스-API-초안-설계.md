@@ -10,15 +10,15 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
 |     ---    |---|     ---                                                                 |
 | 메인 레이아웃  |GET| /api/main                                                               |   
 | 검색: 위치입력(검색어 입력 전) |GET| /api/search                                                    |                                                     
-| 필터링 검색         |GET| /api/filterSearch?region=?&checkinTime=?&checkoutTime=?&minPrice=?&maxPrice=?&maxGuest=?|  
+| 필터링 검색         |GET| /api/filterSearch?region=?&checkinDate=?&checkoutDate=?&minPrice=?&maxPrice=?&maxGuest=?|  
 | 예약 확인     |GET| /api/reservations|   
 
 ---
 
 2. 필터링 검색 API 호출 시, 건너뛰기를 클릭한다면 `(시간, 가격, 게스트에서 건너뛰기 가능)` 기본 값을 담아서 호출 !
 예) 체크인, 체크아웃 건너뛰기 시 기본 값
-- `checkinTime` = 2999-01-01 
-- `checkoutTime` = 2999-01-01
+- `checkinDate` = 2999-01-01 
+- `checkoutDate` = 2999-01-01
 
 예) 최소, 최대 가격에서 건너뛰기 시 기본 값
 - `minPrice` = 0
@@ -211,8 +211,8 @@ https://documenter.getpostman.com/view/15992987/Uz5FLcUQ
 4. 예약 확인
 [
     {
-        "checkInTime": "2022-05-23",
-        "checkoutTime": "2022-06-10",
+        "checkInDate": "2022-05-23",
+        "checkoutDate": "2022-06-10",
         "accommodationAddress": {
             "si": "서울특별시",
             "gun": null,
